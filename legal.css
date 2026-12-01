@@ -13,7 +13,7 @@ ul,ol{padding-left:22px}
 li{margin:6px 0}
 a{color:var(--v);font-weight:600}
 .box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:16px 0}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin:12px 0}
+table{display:block;overflow-x:auto;width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin:12px 0}
 th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);font-size:14.5px;vertical-align:top}
 th{background:var(--lav);color:var(--v)}
 .back{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
