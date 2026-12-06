@@ -14,7 +14,9 @@
 <meta property="og:site_name" content="Rydo">
 <meta property="og:title" content="Rydo · Closed beta now open in Kohat">
 <meta property="og:description" content="Bike & rickshaw rides with fair fares and verified riders. Join the beta and get Rydo on Google Play before launch.">
-<meta property="og:image" content="assets/og-rydo.jpg">
+<meta property="og:image" content="https://bookrydo.online/assets/og-rydo.jpg">
+<meta property="og:url" content="https://bookrydo.online/">
+<link rel="canonical" href="https://bookrydo.online/">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -259,6 +261,21 @@ html{scroll-padding-top:90px;overflow-x:clip}body{overflow-x:clip}nav{gap:16px;w
 .final-join{display:inline-block;margin:6px 0 4px;font-size:17px;padding:15px 28px}
 .beta-card>*{min-width:0}.beta-form input{width:100%;min-width:0}
 @media(max-width:820px){.beta{padding:70px 14px}.beta-card{grid-template-columns:1fr;padding:24px;border-radius:28px;gap:22px}}
+
+/* features locked until launch */
+.f-lock{display:flex;flex-direction:column;align-items:center;margin-top:18px}
+.f-lock p{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:30px;background:var(--l);color:var(--b);font-weight:700;font-size:14.5px}
+.f-cd{display:flex;gap:10px;margin-top:18px}
+.f-cd div{min-width:78px;padding:12px 10px;border-radius:18px;background:#fff;border:1px solid #EDE4FF;box-shadow:0 14px 32px rgba(46,16,101,.08);text-align:center}
+.f-cd b{display:block;font-size:32px;font-weight:900;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1.05}
+.f-cd small{font-size:12px;font-weight:600;color:var(--g)}
+.grid.locked .f>*:not(.lk){filter:blur(9px);opacity:.5;user-select:none;-webkit-user-select:none;pointer-events:none}
+.f .lk{display:none}
+.grid.locked .f .lk{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.grid.locked .f .lk span{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:24px;background:linear-gradient(135deg,var(--b),var(--b2));box-shadow:0 12px 26px rgba(124,58,237,.35)}
+.grid.locked .f .lk b{font-size:14px;font-weight:800;letter-spacing:.5px;color:var(--n);padding:6px 12px;border-radius:20px;background:rgba(255,255,255,.85);border:1px solid #EDE4FF}
+@media(max-width:860px){.grid.locked .f{min-height:150px}}
+@media(max-width:760px){.f-cd{gap:6px}.f-cd div{min-width:62px;padding:9px 6px;border-radius:14px}.f-cd b{font-size:24px}.f-cd small{font-size:11px}}
 </style>
 <noscript><style>.rv,h1 .w,.sub,.stores,.rwrap{opacity:1;transform:none}.story .t:not(.on){opacity:0}</style></noscript>
 </head>
@@ -393,13 +410,13 @@ html{scroll-padding-top:90px;overflow-x:clip}body{overflow-x:clip}nav{gap:16px;w
 <!-- FEATURES -->
 <section class="feats" id="feats">
   <h2 class="rv">So simple, <span class="grad">anyone</span> can ride.</h2>
-  <p class="feature-note">A look at the planned Rydo experience.</p><div class="grid">
-    <div class="f wide rv"><div class="ic">🎤</div><h3>Just say where.</h3><p>Tap the mic, say "Main Bazaar jana hai", done. English or Urdu. No typing needed.</p></div>
-    <div class="f rv"><div class="ic">🤝</div><h3>Pehchan wala rider</h3><p>Every rider is checked with CNIC, license and vehicle photos. See his name, rating and plate before he arrives.</p></div>
-    <div class="f rv"><div class="ic">🛍️</div><h3>Bazaar wait</h3><p>Shop in peace. Your rider waits for a tiny per-minute charge.</p></div>
-    <div class="f rv"><div class="ic">📅</div><h3>Monthly Pass</h3><p>Same rider, same time, every day. Perfect for school and office.</p></div>
-    <div class="f rv"><div class="ic">🏅</div><h3>Gold riders</h3><p>Bronze, Silver, Gold. The best riders earn their badge.</p></div>
-    <div class="f wide rv"><div class="ic">💵</div><h3>Pay your way</h3><p>Cash, bank, JazzCash or EasyPaisa. Whatever works for you.</p></div>
+  <p class="feature-note" id="fnote" hidden>A look at the planned Rydo experience.</p><div class="f-lock" id="flock"><p>🔒 Six features. Revealed on 1 January.</p><div class="f-cd" aria-label="Time until features are revealed"><div><b id="fd">--</b><small>days</small></div><div><b id="fh">--</b><small>hours</small></div><div><b id="fm">--</b><small>min</small></div><div><b id="fs">--</b><small>sec</small></div></div></div><div class="grid locked" id="fgrid">
+    <div class="f wide rv"><div class="lk" aria-hidden="true"><span>🔒</span><b>Unlocks 1 Jan</b></div><div class="ic">🎤</div><h3>Just say where.</h3><p>Tap the mic, say "Main Bazaar jana hai", done. English or Urdu. No typing needed.</p></div>
+    <div class="f rv"><div class="lk" aria-hidden="true"><span>🔒</span><b>Unlocks 1 Jan</b></div><div class="ic">🤝</div><h3>Pehchan wala rider</h3><p>Every rider is checked with CNIC, license and vehicle photos. See his name, rating and plate before he arrives.</p></div>
+    <div class="f rv"><div class="lk" aria-hidden="true"><span>🔒</span><b>Unlocks 1 Jan</b></div><div class="ic">🛍️</div><h3>Bazaar wait</h3><p>Shop in peace. Your rider waits for a tiny per-minute charge.</p></div>
+    <div class="f rv"><div class="lk" aria-hidden="true"><span>🔒</span><b>Unlocks 1 Jan</b></div><div class="ic">📅</div><h3>Monthly Pass</h3><p>Same rider, same time, every day. Perfect for school and office.</p></div>
+    <div class="f rv"><div class="lk" aria-hidden="true"><span>🔒</span><b>Unlocks 1 Jan</b></div><div class="ic">🏅</div><h3>Gold riders</h3><p>Bronze, Silver, Gold. The best riders earn their badge.</p></div>
+    <div class="f wide rv"><div class="lk" aria-hidden="true"><span>🔒</span><b>Unlocks 1 Jan</b></div><div class="ic">💵</div><h3>Pay your way</h3><p>Cash, bank, JazzCash or EasyPaisa. Whatever works for you.</p></div>
   </div>
 </section>
 
@@ -544,6 +561,13 @@ function tickCd(){ let s=Math.max(0,(LAUNCH-new Date())/1000);
   $('#cd').textContent=p(s/86400); $('#ch').textContent=p(s%86400/3600); $('#cm').textContent=p(s%3600/60); $('#cs').textContent=p(s%60); }
 tickCd(); setInterval(tickCd,1000);
 
+
+// features: locked until launch
+function tickFeats(){ const g=document.getElementById('fgrid'); if(!g) return; let s=(LAUNCH-new Date())/1000;
+  if(s<=0){ g.classList.remove('locked'); const l=document.getElementById('flock'); if(l) l.remove(); const n=document.getElementById('fnote'); if(n) n.hidden=false; return; }
+  const p=n=>String(Math.floor(n)).padStart(2,'0'); const set=(id,v)=>{const el=document.getElementById(id); if(el) el.textContent=v;};
+  set('fd',p(s/86400)); set('fh',p(s%86400/3600)); set('fm',p(s%3600/60)); set('fs',p(s%60)); }
+tickFeats(); setInterval(tickFeats,1000);
 // Store links: replace with official URLs at release.
 // ===== closed beta waitlist (Rydo worker) =====
 const WAIT = 'https://rydo-otp.ahmiikhanx885.workers.dev/waitlist';
